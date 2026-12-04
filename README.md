@@ -64,3 +64,18 @@ Issues and pull requests are welcome. Please include your OS version, Flutter ve
 
 No license has been selected for this project yet. Until a `LICENSE` file is added, all rights are reserved by default. Add the license you choose before describing the repository as open source.
 "# cleaner_pro" 
+
+## Screenshots
+
+<p align="center">
+  <img src="screenshots/smart-scan.png" alt="Cleaner Pro Smart Scan" width="49%" />
+  <img src="screenshots/developer-junk.png" alt="Developer Junk cleanup" width="49%" />
+</p>
+<p align="center">
+  <img src="screenshots/privacy-cleanup.png" alt="Privacy cleanup" width="49%" />
+  <img src="screenshots/process-monitor.png" alt="Live process monitor" width="49%" />
+</p>
+<p align="center">
+  <img src="screenshots/game-mode.png" alt="Game Mode" width="80%" />
+</p>
+
